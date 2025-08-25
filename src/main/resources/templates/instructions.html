@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hacker Simulator - Instructions</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link href="/css/style.css" rel="stylesheet">
+</head>
+<body class="hacker-theme">
+    <div class="container-fluid min-vh-100">
+        <!-- Header -->
+        <div class="row pt-4">
+            <div class="col-12 text-center">
+                <h1 class="page-title">HOW TO PLAY</h1>
+                <div class="terminal-line mb-4"></div>
+            </div>
+        </div>
+        
+        <!-- Instructions Content -->
+        <div class="row justify-content-center">
+            <div class="col-lg-8 col-md-10">
+                <div class="instructions-container">
+                    <div class="instruction-section">
+                        <h3 class="section-title">🎯 OBJECTIVE</h3>
+                        <p class="instruction-text">
+                            Type the code snippets as fast and accurately as possible within the 60-second time limit. 
+                            Your goal is to achieve the highest score by balancing speed and accuracy.
+                        </p>
+                    </div>
+                    
+                    <div class="instruction-section">
+                        <h3 class="section-title">⚡ GAMEPLAY</h3>
+                        <ul class="instruction-list">
+                            <li>Click "PLAY GAME" to start a new session</li>
+                            <li>Type the code text that appears on screen exactly as shown</li>
+                            <li>You have 60 seconds to type as much as possible</li>
+                            <li>Focus on both speed and accuracy for the best score</li>
+                            <li>Use the RESET button to start over during a game</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="instruction-section">
+                        <h3 class="section-title">📊 SCORING</h3>
+                        <ul class="instruction-list">
+                            <li><strong>WPM (Words Per Minute):</strong> Measures your typing speed</li>
+                            <li><strong>Accuracy:</strong> Percentage of correctly typed characters</li>
+                            <li><strong>Final Score:</strong> Calculated from WPM and accuracy</li>
+                            <li>Higher accuracy and speed = Higher score!</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="instruction-section">
+                        <h3 class="section-title">🏆 LEADERBOARD</h3>
+                        <p class="instruction-text">
+                            After each game, you can submit your score to the leaderboard. 
+                            Enter your name and see how you rank against other players!
+                        </p>
+                    </div>
+                    
+                    <div class="instruction-section">
+                        <h3 class="section-title">💡 TIPS</h3>
+                        <ul class="instruction-list">
+                            <li>Practice regularly to improve your typing speed</li>
+                            <li>Don't rush - accuracy is just as important as speed</li>
+                            <li>Use proper finger positioning for better efficiency</li>
+                            <li>Take breaks between games to avoid fatigue</li>
+                            <li>Focus on the text, not the timer!</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Action Buttons -->
+        <div class="row justify-content-center mt-4">
+            <div class="col-12 text-center">
+                <button class="btn btn-hacker" onclick="location.href='/'">BACK TO MENU</button>
+                <button class="btn btn-hacker" onclick="location.href='/game'">START GAME</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html> 
